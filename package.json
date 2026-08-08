@@ -10,24 +10,24 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.104.1",
-    "next": "16.2.9",
-    "react": "19.2.7",
-    "react-dom": "19.2.7"
+    "@anthropic-ai/sdk": "^0.115.0",
+    "next": "16.3.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^25",
-    "@types/pg": "^8.11.14",
+    "@types/pg": "^8.20.4",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.2.9",
+    "eslint-config-next": "16.3.0",
     "tailwindcss": "^4",
     "typescript": "^6"
   },
   "optionalDependencies": {
-    "@supabase/supabase-js": "^2.108.1",
-    "pg": "^8.13.1"
+    "@supabase/supabase-js": "^2.112.1",
+    "pg": "^8.22.0"
   }
 }
